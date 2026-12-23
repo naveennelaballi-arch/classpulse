@@ -1,0 +1,2 @@
+Apply the initial schema with `alembic upgrade head` from the backend directory.
+The DATABASE_URL environment variable must point to a PostgreSQL database.
